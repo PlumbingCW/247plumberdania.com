@@ -112,7 +112,7 @@
 <h2>Why the Site Is Call-Only</h2>
 <p>A form puts your problem in a queue. A phone call puts it in front of a dispatcher who can ask where the main valve is and whether the meter is still moving. Those two questions often decide what happens next.</p><p>For that reason every button on this site is a phone link, and there are no forms to fill in. If you would rather write, the email address on the <a href="/contact/">contact page</a> works for questions that are not urgent.</p>
 <h2>How We Talk About Price</h2>
-<p>Plumbing prices depend on access, pipe condition, parts and the hour of the call. Because of that, this site shows published ranges from national guides and names each source, so you can judge them yourself.</p><p>When you call, we will tell you what usually drives the number for your problem and what we need to see before giving a firm figure. If a quote seems far from the ranges on our pages, ask the plumber to explain the difference. A good answer is specific.</p>
+<p>Plumbing prices depend on access, pipe condition, parts and the hour of the call. Because of that, this site shows published ranges from national guides and names each source, so you can judge them yourself.</p><p>When you call, we will tell you what usually drives the number for your problem and what we need to see before giving a firm figure. If the quote seems far from the ranges on our pages, ask the plumber to explain the difference. A good answer is specific.</p>
 <h2>Where to Find Us</h2>
 <p>Our office address is 236 N Federal Hwy, Dania Beach, FL 33004. The 24/7 line is the fastest way to reach us, and the <a href="/contact/">contact page</a> has the email address and a map.</p>
 </section>
@@ -162,14 +162,14 @@
 </footer>
 <script>
 (function(){
-  var btn = document.getElementById('hamburgerBtn');
-  var menu = document.getElementById('mobileMenu');
-  if(!btn || !menu) return;
-  btn.addEventListener('click', function(){
-    var open = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.documentElement.style.overflow = open ? 'hidden' : '';
-  });
+ var btn = document.getElementById('hamburgerBtn');
+ var menu = document.getElementById('mobileMenu');
+ if(!btn || !menu) return;
+ btn.addEventListener('click', function(){
+ var open = menu.classList.toggle('open');
+ btn.setAttribute('aria-expanded', open? 'true' : 'false');
+ document.documentElement.style.overflow = open? 'hidden' : '';
+ });
 })();
 </script>
 </body>
